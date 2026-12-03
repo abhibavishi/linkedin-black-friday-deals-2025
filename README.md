@@ -100,6 +100,7 @@ Manage your LinkedIn connections, track conversations, and nurture relationships
 | [HubSpot CRM](https://www.hubspot.com/products/crm) | Free CRM with LinkedIn integration for managing contacts and sales pipeline | Always free, premium features available | - |
 | [Pipedrive](https://www.pipedrive.com/) | Sales CRM with native LinkedIn integration for B2B sales teams | Up to 30% off annual plans | Dec 6, 2025 |
 | [Salesforce](https://www.salesforce.com/) | Enterprise CRM with LinkedIn Sales Navigator integration | Contact for enterprise pricing | - |
+| [Taskade](https://www.taskade.com/pricing) | Build and host CRMs, client portals, and booking apps from one prompt. Taskade EVE runs agents and automations in the workspace. | **CYBER** — 30% off the first invoice on yearly plans (new subscribers). Max monthly meets the $70 minimum. Monthly Starter, Pro, and Business do not qualify. | Dec 31, 2026 |
 
 ---
 
